@@ -1623,6 +1623,16 @@
         },
         {
           "node": {
+            "start": "2026-12-03 00:30:00",
+            "end": "2026-12-05 23:59:59",
+            "row": 5,
+            "image": "./img/trenerovka.png",
+            "bgColor": "#FACDE5"
+          },
+          "html": "<strong class=\"event-label\">Турнир<br>Транснефть</strong><p class=\"event-content\"><br></p>"
+        },
+        {
+          "node": {
             "start": "2026-12-06 00:30:00",
             "end": "2026-12-07 23:59:59",
             "row": 5,
@@ -1664,12 +1674,12 @@
         {
           "node": {
             "start": "2026-12-18 00:30:00",
-            "end": "2026-12-19 23:59:59",
+            "end": "2026-12-18 23:59:59",
             "row": 5,
             "image": "./img/banket.png",
             "bgColor": "#FACDE5"
           },
-          "html": "<strong class=\"event-label\">Корп. клуб.<br>мероприятие (лаунж)</strong><p class=\"event-content\"><br></p>"
+          "html": "<strong class=\"event-label\">Корп. клуб.<br>мероприятие<br>(лаунж)<br>19:00–22:00</strong><p class=\"event-content\"><br></p>"
         },
         {
           "node": {
@@ -1689,17 +1699,7 @@
             "image": "./img/banket.png",
             "bgColor": "#FAC0E5"
           },
-          "html": "<strong class=\"event-label\">Корпоратив команды<br>КХЛ (Лаундж)<br>ПРЕДВАРИТЕЛЬНО</strong><p class=\"event-content\"><br></p>"
-        },
-        {
-          "node": {
-            "start": "2026-12-20 00:30:00",
-            "end": "2026-12-20 23:59:59",
-            "row": 5,
-            "image": "./img/banket.png",
-            "bgColor": "#FAC0E5"
-          },
-          "html": "<strong class=\"event-label\">Корпоратив команды<br>КХЛ (Лаундж)<br>ПРЕДВАРИТЕЛЬНО</strong><p class=\"event-content\"><br></p>"
+          "html": "<strong class=\"event-label\">Корпоратив команды<br>КХЛ (Лаундж)<br></strong><p class=\"event-content\"><br></p>"
         },
         {
           "node": {

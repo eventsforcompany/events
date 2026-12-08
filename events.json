@@ -1469,7 +1469,7 @@
         {
           "node": {
             "start": "2026-12-20 00:30:00",
-            "end": "2026-12-21 23:59:59",
+            "end": "2026-12-20 23:59:59",
             "row": 1,
             "image": "./img/katanie.png",
             "bgColor": "#FACDE5"
@@ -1663,13 +1663,23 @@
         },
         {
           "node": {
-            "start": "2026-12-08 00:30:00",
-            "end": "2026-12-09 23:59:59",
+            "start": "2026-12-07 00:30:00",
+            "end": "2026-12-07 23:59:59",
             "row": 5,
             "image": "./img/valebol.png",
             "bgColor": "#F39C4b"
           },
-          "html": "<strong class=\"event-label\">Омичка<br>Енисей<br>Игра ?</strong><p class=\"event-content\"><br></p>"
+          "html": "<strong class=\"event-label\">Омичка<br>Енисей<br>Игра 07.12.16:00</strong><p class=\"event-content\"><br></p>"
+        },
+        {
+          "node": {
+            "start": "2026-12-15 00:30:00",
+            "end": "2026-12-15 23:59:59",
+            "row": 5,
+            "image": "./img/banket.png",
+            "bgColor": "#FACDE5"
+          },
+          "html": "<strong class=\"event-label\">Сбер | VIP<br>клиенты и дети</strong><p class=\"event-content\"><br></p>"
         },
         {
           "node": {
@@ -1680,16 +1690,6 @@
             "bgColor": "#FACDE5"
           },
           "html": "<strong class=\"event-label\">Корп. клуб.<br>мероприятие<br>(лаунж)<br>19:00–22:00</strong><p class=\"event-content\"><br></p>"
-        },
-        {
-          "node": {
-            "start": "2026-12-17 00:30:00",
-            "end": "2026-12-17 23:59:59",
-            "row": 5,
-            "image": "./img/banket.png",
-            "bgColor": "#FACDE5"
-          },
-          "html": "<strong class=\"event-label\">ГПН<br>Кураторы<br>Спорта</strong><p class=\"event-content\"><br></p>"
         },
         {
           "node": {
@@ -2015,33 +2015,33 @@
         },
         {
           "node": {
-            "start": "2027-01-06 00:30:00",
-            "end": "2027-01-06 23:59:59",
-            "row": 5,
-            "image": "./img/show.png",
-            "bgColor": "#FACDE5"
-          },
-          "html": "<strong class=\"event-label\">Спектакль</strong><p class=\"event-content\"><br></p>"
-        },
-        {
-          "node": {
-            "start": "2027-01-11 00:30:00",
-            "end": "2027-01-13 23:59:59",
+            "start": "2027-01-08 00:30:00",
+            "end": "2027-01-08 23:59:59",
             "row": 5,
             "image": "./img/valebol.png",
             "bgColor": "#F39C4b"
           },
-          "html": "<strong class=\"event-label\">Омичка<br>Ленинградка</strong><p class=\"event-content\"><br></p>"
+          "html": "<strong class=\"event-label\">Омичка<br>08.01-10.01-12.01</strong><p class=\"event-content\"><br></p>"
         },
         {
           "node": {
-            "start": "2027-01-23 00:30:00",
-            "end": "2027-01-23 23:59:59",
+            "start": "2027-01-10 00:30:00",
+            "end": "2027-01-10 23:59:59",
             "row": 5,
-            "image": "./img/koncert.png",
-            "bgColor": "#FACDE5"
+            "image": "./img/valebol.png",
+            "bgColor": "#F39C4b"
           },
-          "html": "<strong class=\"event-label\">Князь<br>концерт</strong><p class=\"event-content\"><br></p>"
+          "html": "<strong class=\"event-label\">Омичка<br>08.01-10.01-12.01</strong><p class=\"event-content\"><br></p>"
+        },
+        {
+          "node": {
+            "start": "2027-01-12 00:30:00",
+            "end": "2027-01-12 23:59:59",
+            "row": 5,
+            "image": "./img/valebol.png",
+            "bgColor": "#F39C4b"
+          },
+          "html": "<strong class=\"event-label\">Омичка<br>08.01-10.01-12.01</strong><p class=\"event-content\"><br></p>"
         },
         {
           "node": {
@@ -2371,16 +2371,6 @@
             "bgColor": "#F39C4b"
           },
           "html": "<strong class=\"event-label\">Омичка<br>Динамо Ак Барс</strong><p class=\"event-content\"><br></p>"
-        },
-        {
-          "node": {
-            "start": "2027-02-18 00:30:00",
-            "end": "2027-02-22 23:59:59",
-            "row": 5,
-            "image": "./img/banket.png",
-            "bgColor": "#FACDE5"
-          },
-          "html": "<strong class=\"event-label\">Фестиваль<br>спорта ГПН</strong><p class=\"event-content\"><br></p>"
         },
         {
           "node": {
@@ -2734,18 +2724,8 @@
         },
         {
           "node": {
-            "start": "2027-03-10 00:30:00",
-            "end": "2027-03-10 23:59:59",
-            "row": 5,
-            "image": "./img/koncert.png",
-            "bgColor": "#FACDE5"
-          },
-          "html": "<strong class=\"event-label\">Гарик Сукачев<br>Концерт</strong><p class=\"event-content\"><br></p>"
-        },
-        {
-          "node": {
-            "start": "2027-03-11 00:30:00",
-            "end": "2027-03-11 23:59:59",
+            "start": "2027-03-12 00:30:00",
+            "end": "2027-03-12 23:59:59",
             "row": 5,
             "image": "./img/koncert.png",
             "bgColor": "#FACDE5"
@@ -2770,7 +2750,7 @@
             "image": "./img/koncert.png",
             "bgColor": "#FACDE5"
           },
-          "html": "<strong class=\"event-label\">Arktik&Asti</strong><p class=\"event-content\"><br></p>"
+          "html": "<strong class=\"event-label\">Холидейбой</strong><p class=\"event-content\"><br></p>"
         },
         {
           "node": {

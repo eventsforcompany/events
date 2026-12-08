@@ -1663,13 +1663,13 @@
         },
         {
           "node": {
-            "start": "2026-12-07 00:30:00",
-            "end": "2026-12-07 23:59:59",
+            "start": "2026-12-08 00:30:00",
+            "end": "2026-12-09 23:59:59",
             "row": 5,
             "image": "./img/valebol.png",
             "bgColor": "#F39C4b"
           },
-          "html": "<strong class=\"event-label\">Омичка<br>Енисей<br>Игра 16:00</strong><p class=\"event-content\"><br></p>"
+          "html": "<strong class=\"event-label\">Омичка<br>Енисей<br>Игра ?</strong><p class=\"event-content\"><br></p>"
         },
         {
           "node": {

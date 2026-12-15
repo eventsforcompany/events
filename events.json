@@ -1703,6 +1703,16 @@
         },
         {
           "node": {
+            "start": "2026-12-20 00:30:00",
+            "end": "2026-12-20 23:59:59",
+            "row": 5,
+            "image": "./img/trenerovka.png",
+            "bgColor": "#FAC0E5"
+          },
+          "html": "<strong class=\"event-label\">Турнир<br>Backyard<br></strong><p class=\"event-content\"><br></p>"
+        },
+        {
+          "node": {
             "start": "2026-12-24 00:30:00",
             "end": "2026-12-24 23:59:59",
             "row": 5,

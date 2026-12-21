@@ -2845,16 +2845,6 @@
             "bgColor": "#FACDE5"
           },
           "html": "<strong class=\"event-label\">Тест</strong><p class=\"event-content\"><br></p>"
-        },
-        {
-          "node": {
-            "start": "2027-06-02 00:30:00",
-            "end": "2027-06-02 23:59:59",
-            "row": 5,
-            "image": "./img/robot.png",
-            "bgColor": "#FACDE5"
-          },
-          "html": "<strong class=\"event-label\">Тест<br>2</strong><p class=\"event-content\"><br></p>"
         }
       ]
     },
@@ -2873,16 +2863,6 @@
             "bgColor": "#FACDE5"
           },
           "html": "<strong class=\"event-label\">Тест</strong><p class=\"event-content\"><br></p>"
-        },
-        {
-          "node": {
-            "start": "2027-07-02 00:30:00",
-            "end": "2027-07-02 23:59:59",
-            "row": 5,
-            "image": "./img/robot.png",
-            "bgColor": "#FACDE5"
-          },
-          "html": "<strong class=\"event-label\">Тест<br>2</strong><p class=\"event-content\"><br></p>"
         }
       ]
     },
@@ -2901,16 +2881,6 @@
             "bgColor": "#FACDE5"
           },
           "html": "<strong class=\"event-label\">Тест</strong><p class=\"event-content\"><br></p>"
-        },
-        {
-          "node": {
-            "start": "2027-08-02 00:30:00",
-            "end": "2027-08-02 23:59:59",
-            "row": 5,
-            "image": "./img/robot.png",
-            "bgColor": "#FACDE5"
-          },
-          "html": "<strong class=\"event-label\">Тест<br>2</strong><p class=\"event-content\"><br></p>"
         }
       ]
     },
@@ -2920,16 +2890,6 @@
       "end": "2027-09-30",
       "id": "timeline-september",
       "events": [
-        {
-          "node": {
-            "start": "2027-09-01 00:30:00",
-            "end": "2027-09-01 23:59:59",
-            "row": 1,
-            "image": "./img/robot.png",
-            "bgColor": "#FACDE5"
-          },
-          "html": "<strong class=\"event-label\">Тест</strong><p class=\"event-content\"><br></p>"
-        },
         {
           "node": {
             "start": "2027-09-11 00:30:00",
